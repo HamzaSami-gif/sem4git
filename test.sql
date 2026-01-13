@@ -1,0 +1,13 @@
+CREATE TABLE IF NOT EXISTS Student(
+    StudentID INT PRIMARY KEY,
+    Name VARCHAR(100),
+    age INT
+);
+
+DELETE FROM Student;
+
+INSERT OR IGNORE INTO Student VALUES(212,"Hamza",20);
+INSERT INTO Student VALUES(355,"Asad",20);
+INSERT INTO Student VALUES(494,"Zawar",21);
+
+SELECT * FROM Student;
